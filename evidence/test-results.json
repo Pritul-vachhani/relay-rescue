@@ -1,0 +1,27 @@
+{
+	"automated": true,
+	"checks": 47,
+	"engine": "4.7.2-stable (official)",
+	"expected_turns": 18,
+	"failures": [],
+	"route": [
+		"up",
+		"up",
+		"right",
+		"right",
+		"right",
+		"right",
+		"right",
+		"down",
+		"down",
+		"down",
+		"down",
+		"left",
+		"left",
+		"left",
+		"left",
+		"left",
+		"up",
+		"up"
+	]
+}
