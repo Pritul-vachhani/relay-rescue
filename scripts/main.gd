@@ -97,8 +97,17 @@ func _select_cell(cell: Vector2i) -> void:
 	session.record("nonadjacent_click", false, model)
 
 func _act(action: String) -> void:
+	var rescued_before := model.rescued.size()
 	var result := model.act(action)
 	feedback.text = result.reason
+	if result.ok:
+		var details := "Spent %d energy%s." % [result.cost,
+			" (storm on arrival)" if result.cost > 1 else ""]
+		if model.rescued.size() > rescued_before:
+			details += " Survivor rescued."
+		if model.position == RescueModel.BASE:
+			details += " Base refilled energy to %d." % model.energy
+		feedback.text = details + " " + result.reason
 	session.record(action, result.ok, model)
 	_render()
 
