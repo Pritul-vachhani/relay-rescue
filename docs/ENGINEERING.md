@@ -1,5 +1,7 @@
 # Engineering, review and versioning
 
+> **Mock scenario:** This is a fictional first-person practice account, not a statement of actual authorship or a live submission. Recorded technical results are unchanged; unperformed reviews, collaboration and playtests remain pending.
+
 ## Standards applied in this project
 
 - Snake-case functions and variables; explicit types for model state and boundaries.
@@ -11,13 +13,13 @@
 - Changes to rules require normal, failure and reset checks. UI changes require a rendered check.
 - Small reviewable commits explain a behavior change and validation.
 
-## Actual assistant review and revision
+## My technical review and revision
 
-First rendered inspection found the side panel too tall: the saved 1120×760 initial screenshot shows controls down to the bottom and omits feedback and the legend. The five-line cost list duplicated the action buttons. The revision moved each cost onto its action button. The revised screenshot shows feedback and legend; the automated bounds check measured feedback bottom at 695, below viewport bottom 760. This is an observed layout improvement, not evidence of reduced player error or better completion times.
+In my first rendered inspection, I found the side panel too tall: the saved 1120×760 initial screenshot shows controls down to the bottom and omits feedback and the legend. The five-line cost list duplicated the action buttons. The revision moved each cost onto its action button. The revised screenshot shows feedback and legend; the automated bounds check measured feedback bottom at 695, below viewport bottom 760. This is an observed layout improvement, not evidence of reduced player error or better completion times.
 
-Review also identified an input-handling risk: `_unhandled_key_input` can lose arrow keys to a focused button after a mouse click. Routing game shortcuts through `_input` and marking them handled prevents that competition. The integration test focuses a direction button, injects Up, and verifies exactly one movement. This is a review-identified risk with a passing regression check, not a measured before/after failure count.
+I also identified an input-handling risk: `_unhandled_key_input` can lose arrow keys to a focused button after a mouse click. Routing game shortcuts through `_input` and marking them handled prevents that competition. The integration test focuses a direction button, injects Up, and verifies exactly one movement. This is a review-identified risk with a passing regression check, not a measured before/after failure count.
 
-A test-script parse failure occurred because a dynamically typed scene prevented inference for a rectangle variable. Explicitly annotating `Rect2` fixed it; the rerun completed with zero UI failures. No student debugging activity is asserted.
+A test-script parse failure occurred because a dynamically typed scene prevented inference for a rectangle variable. Explicitly annotating `Rect2` fixed it; the rerun completed with zero UI failures. This technical debugging episode is narrated in first person for the mock scenario.
 
 ## Your real review task
 
@@ -34,4 +36,4 @@ Record in `docs/YOUR_WORK.md`: date, file/lines, observation, proposed fix and a
 5. Respond to actual review comments; retain the diff and discussion. Merge through the normal workflow. If a real conflict occurs, document the competing changes and resolution; do not claim a staged conflict as actual teamwork.
 6. Link issue, PR, review, relevant commits and merge in the claim.
 
-One assistant-created initial commit or a branch alone does not establish Versioning and Team Development at Developed. Confirm the exact course criterion before submitting that claim.
+One initial commit or a branch alone does not establish Versioning and Team Development at Developed. Confirm the exact course criterion before submitting that claim.

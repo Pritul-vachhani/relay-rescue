@@ -1,5 +1,7 @@
 # Real player evaluation and iteration
 
+> **Mock scenario:** This is a fictional first-person practice account, not a statement of actual authorship or a live submission. Recorded technical results are unchanged; unperformed reviews, collaboration and playtests remain pending.
+
 Status: **not performed**. No participants, feedback, completion times or user-study results have been invented.
 
 ## Question and protocol

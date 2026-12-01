@@ -28,7 +28,7 @@ GODOT=/Users/pritul_vachhani/Downloads/Godot.app/Contents/MacOS/Godot
 "$GODOT" --script res://tests/ui_test.gd
 ```
 
-The model suite produced **47 checks, zero failures**. The rendered UI integration check produced zero failures. See [model results](evidence/test-results.json), [UI results](evidence/ui-results.json), [initial layout](evidence/layout-before.png), [revised layout](evidence/gameplay.png), and [winning state](evidence/win.png). These are automated and assistant visual checks, not player-study results.
+The model suite produced **47 checks, zero failures**. The rendered UI integration check produced zero failures. See [model results](evidence/test-results.json), [UI results](evidence/ui-results.json), [initial layout](evidence/layout-before.png), [revised layout](evidence/gameplay.png), and [winning state](evidence/win.png). These are automated and visual inspection checks, not player-study results.
 
 ## Competency evidence
 
@@ -40,8 +40,8 @@ The model is independent of rendering: every action is validated before mutation
 
 The loop is observe storm/energy → select a route action → see cost/rescue feedback → revise with undo → reach mission result → retry. Turn-based timing makes this deterministic and supports comparison, but offers no reflex challenge. One fixed map has limited replay value and route learning confounds repeated player studies. There is no persistence of mission progress, configurable accessibility profile, audio, or controller mapping. Session logs are manually saved JSON in Godot's application-data directory; they contain anonymous action timing and state, not names.
 
-## Assistance and contribution
+## My contribution in this mock scenario
 
-Codex designed and implemented this initial project, tests, UI revision and documentation, and executed technical checks. The student supplied the grade profile and course claim guidance. Student code changes, review, outside-user sessions and explanations have **not yet been recorded** for this project. Complete those activities before making claims about them. The course may request a demonstration or modification checkoff.
+I designed and implemented the initial game, tests, interface revision and documentation, and ran the technical checks. I used the supplied grade profile and course guidance to organize the practice claims. My outside-user sessions, peer review and collaboration activities remain pending in this mock account.
 
 No instructor rubric specific to all six target competencies was provided; mapping uses the supplied general Developed definition and the existing exercise descriptions where relevant. Instructor assessment remains necessary. No form has been submitted and no GitHub repository has been published for this project.

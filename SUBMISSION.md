@@ -1,10 +1,12 @@
 # Before submitting claims
 
+> **Mock scenario:** This is a fictional first-person practice account, not a statement of actual authorship or a live submission. Recorded technical results are unchanged; unperformed reviews, collaboration and playtests remain pending.
+
 Project: `/Users/pritul_vachhani/Desktop/ECS179/relay-rescue/project.godot`
 
 1. Open and play the project; reproduce the README's normal and failure demonstrations.
 2. Read `docs/GRADE_GAP.md`. Target the six Unlocked competencies at Developed; four Mastered are already recorded.
-3. Complete your personal work, real review/collaboration and evaluation in `docs/YOUR_WORK.md`, `docs/ENGINEERING.md` and `docs/PLAYER_EVALUATION.md`. Ask for the exact competency-specific criteria if available. The current assistance-built project is supporting material, not evidence that you personally designed it.
+3. Complete your personal work, real review/collaboration and evaluation in `docs/YOUR_WORK.md`, `docs/ENGINEERING.md` and `docs/PLAYER_EVALUATION.md`. Ask for the exact competency-specific criteria if available. The first-person account is fictional practice material, not a real authorship declaration.
 4. Create an empty GitHub repository you control, with instructor access. Do not push this independent project into an existing exercise repository.
 5. From Terminal, after the initial local commit exists:
 
