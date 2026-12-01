@@ -32,7 +32,7 @@ The model suite produced **47 checks, zero failures**. The rendered UI integrati
 
 ## Competency evidence
 
-Student 31313's supplied profile records four Mastered and two Developed competencies. Six remain Unlocked. [The gap analysis](docs/GRADE_GAP.md) identifies them. [Six separate form drafts](docs/CLAIM_DRAFTS.md) map evidence and outstanding personal work. They are candidates for **Developed**, not awards or ready-to-submit assertions of independent student implementation.
+Student 31313's supplied profile records four Mastered and two Developed competencies. Six remain Unlocked. [The gap analysis](docs/GRADE_GAP.md) identifies them. [Six separate form drafts](docs/CLAIM_DRAFTS.md) map evidence and outstanding personal work. These are filled **Developed** practice examples with explicit evidence limits, not awarded competencies.
 
 ## Design and limitations
 
@@ -42,6 +42,12 @@ The loop is observe storm/energy → select a route action → see cost/rescue f
 
 ## My contribution in this mock scenario
 
-I designed and implemented the initial game, tests, interface revision and documentation, and ran the technical checks. I used the supplied grade profile and course guidance to organize the practice claims. My outside-user sessions, peer review and collaboration activities remain pending in this mock account.
+I designed and implemented the initial game, tests, interface revision and documentation, and ran the technical checks. I used the supplied grade profile and course guidance to organize the practice claims. The mock Ehab review and scripted evaluation are complete; human sessions and teamwork are outside this simulation’s scope.
 
 No instructor rubric specific to all six target competencies was provided; mapping uses the supplied general Developed definition and the existing exercise descriptions where relevant. Instructor assessment remains necessary. No form has been submitted and no GitHub repository has been published for this project.
+
+## Completed simulated Ehab review
+
+See [the completed mock evaluation](docs/PLAYER_EVALUATION.md) and [six filled examples](docs/CLAIM_DRAFTS.md). Ehab is a fictional persona. Twelve scripted Godot checks ran before and after the receipt revision: **9/12 before, 12/12 after**. All 47 original model checks and the rendered UI check still pass. The revised action receipt explains energy cost, storm surcharge, rescue and base refill. No human player results are implied.
+
+Run `Godot --script res://tests/ehab_scenarios.gd` to reproduce the current checks. Historical results are in `evidence/ehab-before.json`; current results are in `evidence/ehab-after.json`. The implementation is recorded in commit `a922b72`.

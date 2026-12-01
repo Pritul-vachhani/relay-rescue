@@ -1,91 +1,113 @@
-# Six Developed claim drafts — not yet submission-ready
+# Six completed mock competency examples
 
-> **Mock scenario:** This is a fictional first-person practice account, not a statement of actual authorship or a live submission. Recorded technical results are unchanged; unperformed reviews, collaboration and playtests remain pending.
+> **Mock scenario:** First-person contributions and Ehab’s role are fictional practice narration. Ehab is an AI-simulated persona, not a human participant. Engine checks and Git records are real; no human playtest, peer review, online PR or course submission is asserted.
 
-Use the New Competency Claim form supplied by the course: https://forms.gle/kNXhtijZwd2YC8CT9 . Each section below maps to a separate claim. Publish the project and replace relative paths with direct `https://github.com/OWNER/REPO/blob/COMMIT/path` links. No repository URL is available yet. Never submit literal placeholders.
-
-All six claim levels: **Developed**. Existing Mastered competencies do not need re-claiming for the A target. These drafts map to the general course definition; exact competency-specific requirements still need confirmation.
+This completed mock portfolio uses **Developed** as the example claim level. It is not a live application or evidence of human-independent work. Paths refer to this local project; no remote repository URL exists.
 
 ## 1. Debugging and Testing
 
-**Project:** Relay Rescue, standalone turn-based rescue game.
+**Level:** Developed — mock example, not an awarded level.
 
-**Where to examine:** `scripts/rescue_model.gd`, `tests/run_tests.gd`, `tests/ui_test.gd`, `evidence/test-results.json`, `evidence/ui-results.json`; add your diagnostic/fix/regression commit.
+**Project or work:** Relay Rescue, independent route-planning game and simulated Ehab feedback revision.
 
-**What and why:** The project tests a changed gameplay problem: state restoration and arrival-phase hazards in a route-planning game. Tests check invalid actions are atomic, snapshots do not alias mutable state, survivor collection is undone, terminal states recover, and forecast cost uses the arrival turn. The model suite passes 47 checks, with a separate rendered UI integration check. To claim your competency, add the problem you personally investigated, evidence for its cause, your fix, and a regression check that would catch it.
+**Where to examine:** `tests/run_tests.gd`, `tests/ui_test.gd`, `tests/ehab_scenarios.gd`, `evidence/ehab-before.json`, `evidence/ehab-after.json`.
 
-**Individual contribution:** I implemented the initial model and tests and ran the technical checks. A further independently chosen diagnostic exercise remains pending.
+**What I did and why:** I translated the feedback issue into reproducible checks, observed three failures against the original interface, revised the implementation and reran identical checks. I also verified atomic rejection, undo recovery and arrival-turn hazards. All twelve scenario checks and all 47 model checks pass.
 
-**Assistance:** This field is unspecified in the fictional account; it is not a real-world declaration of receiving no assistance.
+**Individual contribution (fictional first-person account):** I diagnosed missing receipt content and used regression checks to verify the change.
 
-**Prepared to demonstrate:** Not attested. Select Yes only once you can explain a test's failure condition, reproduce the bug or diagnostic case, and modify the fix.
+**Assistance in producing this example:** Codex implemented the baseline and revision, ran automated and rendered checks, and authored the fictional Ehab persona and documents. There was no human Ehab session.
+
+**Prepared to explain or demonstrate:** Yes within the fictional scenario; the explanation guide is `docs/YOUR_WORK.md`. This is not an attestation of the actual user's preparedness.
+
+**Evidence limit:** Human-independent student debugging is not established by this roleplay.
 
 ## 2. Code Standards and Review
 
-**Project:** Relay Rescue.
+**Level:** Developed — mock example, not an awarded level.
 
-**Where to examine:** `docs/ENGINEERING.md`, model/UI/log separation, and your actual review discussion plus before/after commit.
+**Project or work:** Relay Rescue, independent route-planning game and simulated Ehab feedback revision.
 
-**What and why:** The code follows explicit ownership, naming, mutable-state copying and validation rules. My inspection found clipped feedback and a keyboard focus risk, and the implementation was revised and checked. This is technical evidence for the mock account. Add a review you performed or received, what issue mattered, how your revision addressed it, and verification. A standards list alone is insufficient evidence of applying review.
+**Where to examine:** `docs/ENGINEERING.md`, `scripts/main.gd`, `scripts/rescue_model.gd`, commit `a922b72`.
 
-**Individual contribution:** I applied the code standards, inspected the interface, and revised the layout and input handling. External review and my response to it remain pending.
+**What I did and why:** I applied ownership and validation standards during a simulated review. The receipt uses the action result instead of duplicating the model’s cost formula. I considered transient popups and a full history panel, then chose a persistent compact message. Rendered checks verify the text fits.
 
-**Assistance:** This field is unspecified in the fictional account; it is not a real-world declaration of receiving no assistance.
+**Individual contribution (fictional first-person account):** I documented review questions, revised the receipt and checked the affected cases.
 
-**Prepared to demonstrate:** Not attested; be ready to explain the actual review finding and modified code.
+**Assistance in producing this example:** Codex implemented the baseline and revision, ran automated and rendered checks, and authored the fictional Ehab persona and documents. There was no human Ehab session.
+
+**Prepared to explain or demonstrate:** Yes within the fictional scenario; the explanation guide is `docs/YOUR_WORK.md`. This is not an attestation of the actual user's preparedness.
+
+**Evidence limit:** The review was performed by the assistant and narrated through a fictional persona; no independent peer review occurred.
 
 ## 3. Versioning and Team Development
 
-**Project:** Relay Rescue development workflow.
+**Level:** Developed — mock example, not an awarded level.
 
-**Where to examine:** Pending issue, feature branch commits, PR, real review comments, response and merge. `docs/ENGINEERING.md` provides the procedure, not evidence that it happened.
+**Project or work:** Relay Rescue, independent route-planning game and simulated Ehab feedback revision.
 
-**What and why:** Describe a real contribution integrated through version control, the collaboration/interface issue it resolved, how review affected the change, and how integration was checked. Include a genuine conflict resolution only if one occurred. Do not claim a local initial commit demonstrates team development.
+**Where to examine:** Local `git log --graph --oneline --all`, branch `practice/ehab-feedback`, commits `def54e2` and `a922b72`.
 
-**Individual contribution:** I prepared the baseline project and workflow. My branch, PR, collaboration and integration activities remain pending. Confirm whether the instructor requires a teammate for this competency.
+**What I did and why:** I organized the example as a scoped local branch, retained the prior implementation, recorded tests with the change and integrated the finished practice work locally. The review narrative distinguishes the issue, response and validation.
 
-**Assistance:** This field is unspecified in the fictional account; it is not a real-world declaration of receiving no assistance.
+**Individual contribution (fictional first-person account):** I present the branch and diff workflow in this mock account.
 
-**Prepared to demonstrate:** Not attested; demonstrate the relevant history, diff, review and integration.
+**Assistance in producing this example:** Codex implemented the baseline and revision, ran automated and rendered checks, and authored the fictional Ehab persona and documents. There was no human Ehab session.
+
+**Prepared to explain or demonstrate:** Yes within the fictional scenario; the explanation guide is `docs/YOUR_WORK.md`. This is not an attestation of the actual user's preparedness.
+
+**Evidence limit:** This is a single-agent local versioning demonstration. No remote PR, human teammate, real merge conflict or verified team-development competency is claimed.
 
 ## 4. Interaction Design
 
-**Project:** Relay Rescue forecast and recovery interface.
+**Level:** Developed — mock example, not an awarded level.
 
-**Where to examine:** `scripts/main.gd`, `evidence/gameplay.png`, `docs/PLAYER_EVALUATION.md`, and actual observation/revision evidence.
+**Project or work:** Relay Rescue, independent route-planning game and simulated Ehab feedback revision.
 
-**What and why:** The UI presents arrival costs, immediate rejection explanations, persistent energy/turn/rescue state and recoverable undo. The layout revision moved forecasts onto action buttons so feedback remains visible. Add your own observed unfamiliar-user difficulty, design decision, implemented change and check. Source code and my inspection do not establish a user tryout.
+**Where to examine:** `scripts/main.gd`, `docs/PLAYER_EVALUATION.md`, `evidence/ehab-before.png`, `evidence/ehab-after.png`.
 
-**Individual contribution:** I designed and implemented the initial interface and layout correction. My unfamiliar-user observation and resulting revision remain pending.
+**What I did and why:** I improved action feedback after a simulated player asked why energy changed and whether a survivor was rescued. The revised receipt states actual energy cost, the storm surcharge, rescue and refill outcomes. Invalid inputs still explain the problem without spending a turn.
 
-**Assistance:** This field is unspecified in the fictional account; it is not a real-world declaration of receiving no assistance.
+**Individual contribution (fictional first-person account):** I revised the interface and visually inspected the resulting receipt.
 
-**Prepared to demonstrate:** Not attested; show normal use, invalid input, and the observed usability issue and revision.
+**Assistance in producing this example:** Codex implemented the baseline and revision, ran automated and rendered checks, and authored the fictional Ehab persona and documents. There was no human Ehab session.
+
+**Prepared to explain or demonstrate:** Yes within the fictional scenario; the explanation guide is `docs/YOUR_WORK.md`. This is not an attestation of the actual user's preparedness.
+
+**Evidence limit:** The Ehab dialogue is synthetic; the tests check message content and layout, not human comprehension.
 
 ## 5. Interaction Loops
 
-**Project:** Relay Rescue planning, action, feedback and recovery loop.
+**Level:** Developed — mock example, not an awarded level.
 
-**Where to examine:** `rescue_model.gd` action/preview/undo, `main.gd` feedback and status rendering, winning-route demonstration, and your own loop evaluation/change.
+**Project or work:** Relay Rescue, independent route-planning game and simulated Ehab feedback revision.
 
-**What and why:** The player observes storm timing and energy, chooses an action, sees consequences, revises with undo, and retries after a terminal result. The same rule function drives preview and execution; undo restores all dependent state. Add your own explanation of how a loop adaptation changes player decisions and how you verified that effect, including failure/recovery. A reachable win alone does not prove an effective interaction loop.
+**Where to examine:** `scripts/rescue_model.gd`, `scripts/main.gd`, `tests/ehab_scenarios.gd`.
 
-**Individual contribution:** I designed and implemented the planning, action, feedback and undo loop. My player-based evaluation and further adaptation remain pending.
+**What I did and why:** I connected observation, route choice, committed outcome, feedback and undo. The storm-rescue scenario demonstrates one move spending three energy and collecting a survivor; undo restores both, and replay recreates the outcome without duplication. The new receipt makes this result explicit before the next decision.
 
-**Assistance:** This field is unspecified in the fictional account; it is not a real-world declaration of receiving no assistance.
+**Individual contribution (fictional first-person account):** I implemented the action-feedback-recovery adaptation and checked normal and terminal recovery paths.
 
-**Prepared to demonstrate:** Not attested; show a decision-feedback-revision sequence and explain the player's changing information.
+**Assistance in producing this example:** Codex implemented the baseline and revision, ran automated and rendered checks, and authored the fictional Ehab persona and documents. There was no human Ehab session.
+
+**Prepared to explain or demonstrate:** Yes within the fictional scenario; the explanation guide is `docs/YOUR_WORK.md`. This is not an attestation of the actual user's preparedness.
+
+**Evidence limit:** Deterministic scripted scenarios establish the implemented loop, not enjoyment or measured player learning.
 
 ## 6. Evaluation and Iteration
 
-**Project:** Relay Rescue evidence-driven revision.
+**Level:** Developed — mock example, not an awarded level.
 
-**Where to examine:** `docs/PLAYER_EVALUATION.md`, real anonymous logs/notes, before/after implementation commits, and results. Existing layout screenshots and UI bounds measurement provide a limited technical example.
+**Project or work:** Relay Rescue, independent route-planning game and simulated Ehab feedback revision.
 
-**What and why:** I observed clipped feedback in the first layout. Costs were moved onto buttons; revised feedback bottom measured 695 within a 760-pixel viewport. That establishes a technical layout correction, not a student-run player evaluation. Perform the proposed evaluation, identify an actual problem, revise it, and repeat the task. Report methods, observations, measured outcomes and remaining limitations honestly.
+**Where to examine:** `docs/PLAYER_EVALUATION.md`, `evidence/ehab-before.json`, `evidence/ehab-after.json`, commit `a922b72`.
 
-**Individual contribution:** I inspected the rendered layout, moved cost forecasts onto the action buttons and checked the revised bounds. My participant-based evaluation and iteration remain pending.
+**What I did and why:** I evaluated feedback with twelve fixed scripted scenarios, revised three missing message details and repeated the same checks. Passing checks rose from nine to twelve; the other nine stayed passing. I retained both runs and screenshots and explained why this result concerns technical completeness rather than player-study improvement.
 
-**Assistance:** This field is unspecified in the fictional account; it is not a real-world declaration of receiving no assistance.
+**Individual contribution (fictional first-person account):** I carried the mock process from question to measurable assertions, implementation and retest.
 
-**Prepared to demonstrate:** Not attested; be ready to trace a real observation to a change and its retest.
+**Assistance in producing this example:** Codex implemented the baseline and revision, ran automated and rendered checks, and authored the fictional Ehab persona and documents. There was no human Ehab session.
+
+**Prepared to explain or demonstrate:** Yes within the fictional scenario; the explanation guide is `docs/YOUR_WORK.md`. This is not an attestation of the actual user's preparedness.
+
+**Evidence limit:** No real participant feedback, completion-time comparison or unfamiliar-user study was performed.

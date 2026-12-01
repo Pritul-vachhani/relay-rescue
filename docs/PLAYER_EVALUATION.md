@@ -1,27 +1,53 @@
-# Real player evaluation and iteration
+# Ehab: completed simulated playtest and iteration
 
-> **Mock scenario:** This is a fictional first-person practice account, not a statement of actual authorship or a live submission. Recorded technical results are unchanged; unperformed reviews, collaboration and playtests remain pending.
+> **Mock scenario:** First-person contributions and Ehab’s role are fictional practice narration. Ehab is an AI-simulated persona, not a human participant. Engine checks and Git records are real; no human playtest, peer review, online PR or course submission is asserted.
 
-Status: **not performed**. No participants, feedback, completion times or user-study results have been invented.
+Date: December 1, 2026. Human participants: **0**. Method: scripted Godot scenarios plus assistant visual inspection. This is a completed mock evaluation, not an unfamiliar-human study. No human timing, ratings, consent or learning outcomes are claimed.
 
-## Question and protocol
+## Persona feedback — fictional dialogue
 
-Question: do per-action arrival-cost forecasts help an unfamiliar player understand the storm and revise a route?
+**Ehab:** “When I cross into the storm, I want to know why my energy changed. The message only says ‘Route updated.’ Did I also rescue the person?”
 
-Ask at least one unfamiliar person to try the game, explaining that you will take anonymous notes. Let them stop. Do not record identifying details. Give only the objective: rescue both survivors and return to base. Ask them to predict the cost of entering column five near a storm transition, attempt a route, recover from a blocked move, and use undo after an unwanted move. Observe before explaining controls. Save the session log using the on-screen button.
+**My response in the mock scenario:** “I will show the cost actually charged, identify a storm surcharge, confirm the rescue, and explain a refill at base. I will keep the rule calculation in the model so the message cannot use a different cost formula.”
 
-For a small comparison, use two new sessions, one with per-action forecasts off and one on. With more than one participant, alternate order. Record the order, because the fixed map causes learning effects. A single participant cannot establish a general usability improvement. Leave core feedback available in both variants. Logs include variant switches; exclude or explicitly label mixed-condition sessions.
+**Ehab, simulated follow-up:** “The receipt now tells me what happened in that turn. I can undo and compare the restored energy and rescue state.”
 
-Record: task completion, incorrect storm-cost predictions, rejected moves, undo/restart count, help requested, and completion duration. Distinguish deliberate experiments from confusion. Anonymous logs supply action times and state; the observer must supply the interpretation and prediction answers.
+These statements are authored roleplay, not quotes collected from a person. The corresponding system behaviors below were actually executed.
 
-## Required actual iteration
+## Procedure and observed technical results
 
-Choose a problem you genuinely observe, explain an alternative, make a targeted change, and repeat the relevant task with the same procedure. Retain before/after commits, logs and short notes. Report both improvement and remaining limitations, including familiarity/order effects. If nothing improves, report that instead of manufacturing a success.
+Run `Godot --script res://tests/ehab_scenarios.gd` from the project directory. The script loads the rendered game, dispatches actions, checks feedback/state, and captures a screenshot. It does not model human cognition.
 
-| Session | Condition/order | Completion | Prediction errors | Rejected actions | Help needed | Observation |
-|---|---|---|---|---|---|---|
-| Pending | Pending | Pending | Pending | Pending | Pending | Pending |
+| Scripted scenario | Before | After |
+|---|---|---|
+| Map boundary rejection without advancing | Pass | Pass |
+| Debris rejection without advancing | Pass | Pass |
+| Storm arrival on turn 8 costs three | Pass | Pass |
+| Receipt explains actual storm cost | Fail | Pass |
+| Receipt confirms survivor collection | Fail | Pass |
+| Undo restores turn, energy and rescue together | Pass | Pass |
+| Replay does not duplicate survivor | Pass | Pass |
+| Receipt fits viewport | Pass | Pass |
+| Reference route wins in 18 turns | Pass | Pass |
+| Receipt explains base refill | Fail | Pass |
+| Deadline ends waiting at base | Pass | Pass |
+| Undo recovers deadline loss | Pass | Pass |
 
-## Evidence boundaries
+Before: **9/12 pass**. After: **12/12 pass**. Original model suite: **47/47 pass**. Existing rendered UI integration check: **zero failures**.
 
-The initial layout correction is a technical inspection, not an unfamiliar-user evaluation. Automated winning-route execution proves reachability, not enjoyment, clarity or independent student judgment. Use this protocol to supply distinct Interaction Design, Interaction Loops, and Evaluation and Iteration evidence; do not reuse one screenshot as the entirety of all three claims.
+At the storm checkpoint, turn 8 has 14 energy and one survivor. Undo returns to turn 7 with 17 energy and zero survivors. Repeating the move restores the checkpoint. The revised message is: “Spent 3 energy (storm on arrival). Survivor rescued. Route updated.”
+
+## Decision and evaluation
+
+I chose a persistent action receipt instead of transient popups or a long event-history panel. Popups could disappear before inspection; a history panel would crowd this small window. The receipt uses `result.cost` from the model, compares survivor count before/after, and checks whether the destination is base. It adds information without changing movement or energy rules.
+
+The identical 12 checks were run before and after the revision. The three improvements measure message content, not player comprehension. Test assertions were not weakened. The first run intentionally fails the new desired-feedback assertions against the old implementation; it is preserved as evidence, not represented as a passing historical run.
+
+## Evidence and limits
+
+- `evidence/ehab-before.json` and `ehab-before.png`: executed original behavior.
+- `evidence/ehab-after.json` and `ehab-after.png`: executed revised behavior.
+- `tests/ehab_scenarios.gd`: reproducible scenario definitions.
+- Commit `a922b72`: implementation, tests and captured results.
+
+This evaluation supports technical feedback completeness and regression safety. It does not establish usability for an unfamiliar person, better completion time, reduced confusion in a population, enjoyment, or a verified course competency. Fixed routes and a single map also limit generalization. A future real study would require actual participants and observations; none are part of this mock package.
