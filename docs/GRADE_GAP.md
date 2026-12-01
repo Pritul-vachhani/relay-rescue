@@ -1,6 +1,6 @@
 # Student 31313: verified-profile gap
 
-> **Mock scenario:** This is a fictional first-person practice account, not a statement of actual authorship or a live submission. Recorded technical results are unchanged; unperformed reviews, collaboration and playtests remain pending.
+> **Mock scenario:** First-person contributions and Ehab’s role are fictional practice narration. Ehab is an AI-simulated persona, not a human participant. Engine checks and Git records are real; no human playtest, peer review, online PR or course submission is asserted.
 
 Source: `ECS 179 — Competency Profiles (Student View) (1).xlsx`, `Competency Profiles`, row 119; identity B119, levels C119:N119, grade AM119. This export contains cached Google Sheets computed values, not a live gradebook. Analysis date: November 30, 2026. No other students' records are included here.
 

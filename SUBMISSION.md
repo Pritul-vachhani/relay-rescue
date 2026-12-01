@@ -1,28 +1,28 @@
-# Before submitting claims
+# Mock project handoff
 
-> **Mock scenario:** This is a fictional first-person practice account, not a statement of actual authorship or a live submission. Recorded technical results are unchanged; unperformed reviews, collaboration and playtests remain pending.
+> **Mock scenario:** First-person contributions and Ehab’s role are fictional practice narration. Ehab is an AI-simulated persona, not a human participant. Engine checks and Git records are real; no human playtest, peer review, online PR or course submission is asserted.
 
-Project: `/Users/pritul_vachhani/Desktop/ECS179/relay-rescue/project.godot`
+This practice package is complete for the agreed simulation scope. No course form or GitHub upload was performed.
 
-1. Open and play the project; reproduce the README's normal and failure demonstrations.
-2. Read `docs/GRADE_GAP.md`. Target the six Unlocked competencies at Developed; four Mastered are already recorded.
-3. Complete your personal work, real review/collaboration and evaluation in `docs/YOUR_WORK.md`, `docs/ENGINEERING.md` and `docs/PLAYER_EVALUATION.md`. Ask for the exact competency-specific criteria if available. The first-person account is fictional practice material, not a real authorship declaration.
-4. Create an empty GitHub repository you control, with instructor access. Do not push this independent project into an existing exercise repository.
-5. From Terminal, after the initial local commit exists:
+Open `/Users/pritul_vachhani/Desktop/ECS179/relay-rescue/project.godot` in Godot and press F5. Read `README.md` for controls and reproducible routes.
+
+- `docs/CLAIM_DRAFTS.md`: six filled mock form examples.
+- `docs/PLAYER_EVALUATION.md`: fictional Ehab dialogue and real executed scenario results.
+- `docs/YOUR_WORK.md`: first-person practice narrative and explanation guide.
+- `docs/ENGINEERING.md`: technical review, alternatives and authentic local history.
+- `docs/GRADE_GAP.md`: analysis of the supplied historical profile.
+
+From the project directory:
 
 ```sh
-cd ~/Desktop/ECS179/relay-rescue
-git status
-git log -1 --oneline
-# Replace YOUR_REPOSITORY_URL with your actual empty repository URL.
-git remote add origin YOUR_REPOSITORY_URL
-git push -u origin main
+GODOT=/Users/pritul_vachhani/Downloads/Godot.app/Contents/MacOS/Godot
+"$GODOT" --headless --editor --import --quit
+"$GODOT" --headless --script res://tests/run_tests.gd
+"$GODOT" --script res://tests/ui_test.gd
+"$GODOT" --script res://tests/ehab_scenarios.gd
+git log --graph --oneline --all
 ```
 
-For subsequent work, create a feature branch and use a PR as described in the engineering guide. Commit intended files explicitly; avoid staging raw participant data without consent. Preserve authentic authorship and history.
+The preserved before-change evidence records 9/12 passing checks. The current scenario runner records 12/12. Do not rerun with `--before` on the revised version and treat that output as the historical baseline.
 
-6. Replace claim-draft paths with exact commit/file links, and include real PR/review and evaluation evidence. Fill all pending contribution fields truthfully. Do not submit the pending drafts unchanged.
-7. Use the **New Competency Claim form**, https://forms.gle/kNXhtijZwd2YC8CT9, separately for the six distinct competency claims if the form supports one competency per response. The other form, https://forms.gle/6Pfbkc7DzDYBkggZ6, is for exercise grading and revisions, not this independent project.
-8. Select the preparedness answer based on whether you can explain and modify the work. Save each form confirmation. A GitHub upload does not submit a form; a form receipt does not verify a competency. Check the updated grade profile after assessment.
-
-No remote repository, form submission, participant study, peer review or new competency verification has been completed by this setup. There is no guarantee of an A; the supplied grading scheme reaches A if all six missing competencies are subsequently verified at Developed or higher while the existing four Mastered remain recorded.
+The real-world scope excludes a human usability study, team PR review, course verification and public publication. Those exclusions are explicit limitations of the simulation, not unfilled form fields. A real submission would require suitable actual evidence and truthful contribution statements under the course rules.
