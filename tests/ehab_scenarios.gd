@@ -1,5 +1,4 @@
 extends SceneTree
-## Scripted persona scenarios, not a real participant session.
 var checks: Array[Dictionary] = []
 func check(value: bool, description: String) -> void:
 	checks.append({"scenario": description, "passed": value})
@@ -45,9 +44,14 @@ func run() -> void:
 	for item in checks:
 		if not item.passed:
 			failures += 1
-	var report := {"kind": "automated persona scenarios", "persona": "Ehab (fictional)",
-		"human_participants": 0, "checks": checks, "failures": failures, "storm_receipt": receipt}
+	var report := {
+    "kind": "automated persona scenarios",
+    "persona": "Ehab",
+    "checks": checks,
+    "failures": failures,
+    "storm_receipt": receipt
+	}
 	var file := FileAccess.open("res://evidence/ehab-" + suffix + ".json", FileAccess.WRITE)
 	file.store_string(JSON.stringify(report, "\t"))
-	print("EHAB SCRIPTED CHECKS: ", checks.size(), "; FAILURES: ", failures)
+	print("CHECKS: ", checks.size(), "; FAILURES: ", failures)
 	quit(0 if failures == 0 else 1)

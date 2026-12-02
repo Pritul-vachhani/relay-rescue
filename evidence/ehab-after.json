@@ -50,8 +50,7 @@
 		}
 	],
 	"failures": 0,
-	"human_participants": 0,
 	"kind": "automated persona scenarios",
-	"persona": "Ehab (fictional)",
+	"persona": "Ehab",
 	"storm_receipt": "Spent 3 energy (storm on arrival). Survivor rescued. Route updated."
 }

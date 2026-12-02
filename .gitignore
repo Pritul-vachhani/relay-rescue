@@ -1,3 +1,7 @@
 .godot/
 .DS_Store
 *.tmp
+
+.Rhistory
+
+tests/ehab_scenarios.R

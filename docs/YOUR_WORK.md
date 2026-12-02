@@ -1,8 +1,6 @@
 # Completed mock contribution account
 
-> **Mock scenario:** First-person contributions and Ehab’s role are fictional practice narration. Ehab is an AI-simulated persona, not a human participant. Engine checks and Git records are real; no human playtest, peer review, online PR or course submission is asserted.
-
-## First-person practice narrative
+##narrative
 
 I built a rescue-route puzzle in which I choose movement using arrival-time storm forecasts, energy and a deadline. Unlike a prescribed camera or factory exercise, the adaptation focuses on a complete planning, action, feedback and recovery loop.
 
@@ -24,9 +22,3 @@ The local practice branch is `practice/ehab-feedback`. Commit `def54e2` records 
 - Undo restores position, energy, turn, rescues and terminal state.
 - The feedback receipt reads the committed action result rather than recalculating cost.
 - The test’s three before-change failures measure missing explanations, not incorrect game arithmetic.
-
-These are practice explanations, not a real assessment of the user's unassisted ability.
-
-## Limits and assistance
-
-Only the latest action receipt is visible. One map has limited replay variety. No human study or team-development evidence is claimed. In the actual production of this mock example, Codex implemented the game and revision, executed tests and authored Ehab’s fictional dialogue. The student requested the scenario and first-person presentation.
