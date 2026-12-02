@@ -51,7 +51,6 @@ The loop is observe storm/energy → select a route action → see cost/rescue f
 
 I designed and implemented the initial game, tests, interface revision and documentation, and ran the technical checks. I used the supplied grade profile and course guidance to organize the practice claims. Ehab completed the human playtest and peer review described below; I handled the implementation and revisions.
 
-No instructor rubric specific to all six target competencies was provided; mapping uses the supplied general Developed definition and the existing exercise descriptions where relevant.
 
 ## Ehab’s playtest and peer review
 
