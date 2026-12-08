@@ -47,17 +47,12 @@ The model is independent of rendering: every action is validated before mutation
 
 The loop is observe storm/energy → select a route action → see cost/rescue feedback → revise with undo → reach mission result → retry. Turn-based timing makes this deterministic and supports comparison, but offers no reflex challenge. One fixed map has limited replay value and route learning confounds repeated player studies. There is no persistence of mission progress, configurable accessibility profile, audio, or controller mapping. Session logs are manually saved JSON in Godot's application-data directory; they contain anonymous action timing and state, not names.
 
-## My contribution
+## Assistance and contribution
 
-I designed and implemented the initial game, tests, interface revision and documentation, and ran the technical checks. I used the supplied grade profile and course guidance to organize the practice claims. Ehab completed the human playtest and peer review described below; I handled the implementation and revisions.
+Codex proposed, designed, and implemented the game, tests, and interface revisions. Codex ran the technical checks and carried out the feature branch and merge. Pritul supplied the course criteria, directed the competency goals, edited the scenario reporting and documentation, and prepared the submission.
 
+## Automated evaluation
 
-## Ehab’s playtest and peer review
+Ehab was a fictional persona used to frame scripted scenarios. No human playtest or peer review took place as part of this work. The before-and-after runs passed 9 of 12 checks and 12 of 12 checks, respectively. All 47 model checks passed, and the rendered UI check reported no failures.
 
-Ehab completed a human playtest covering movement, blocked actions, storm timing, survivor collection, undo, restart and returning to base. He pointed out that “Route updated” did not explain why energy changed or confirm whether a survivor had been rescued. I revised the action receipt to show the actual energy cost, storm surcharge, rescue confirmation and base refill.
-
-Ehab also completed a peer review of the action-feedback and undo paths. He asked whether the receipt duplicated the storm-cost calculation and whether undo restored both energy and survivor collection. I explained that the receipt reads the model’s returned cost and that undo restores the complete snapshot. He reviewed those decisions and the corresponding regression cases.
-
-For the technical verification, twelve scripted Godot checks ran before and after the receipt revision: **9/12 before, 12/12 after**. All 47 original model checks and the rendered UI check still pass. These counts measure automated checks, not Ehab’s performance. See [the evaluation record](docs/PLAYER_EVALUATION.md) and [six claim examples](docs/CLAIM_DRAFTS.md).
-
-Run `Godot --script res://tests/ehab_scenarios.gd` to reproduce the current checks. Historical results are in the previous report (removed at the owner’s request); current results are in `evidence/ehab-after.json`. The implementation is recorded in commit `a922b72`.
+See the [evaluation report](docs/PLAYER_EVALUATION.md) and [engineering notes](docs/ENGINEERING.md).
